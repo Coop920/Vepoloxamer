@@ -5,8 +5,46 @@ import SiteFooter from '../components/SiteFooter.astro';
 import StoryboardContent from '../components/StoryboardContent.astro';
 import pageHtml from '../storyboard/news.html?raw';
 ---
-<BaseLayout title="News | LifeRaft Biosciences">
+<BaseLayout title="News & Media | LifeRaft Biosciences">
   <SiteHeader />
   <StoryboardContent html={pageHtml} />
   <SiteFooter />
 </BaseLayout>
+
+<style is:global>
+  .news-page-intro { margin-bottom: 34px; }
+  .news-section { margin: 24px 0 56px; }
+  .news-section-header { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:18px; }
+  .news-section-header .wf-hero-kicker { margin-bottom:8px; }
+  .news-section-header h2 { font-family:'Cormorant Garamond',serif; font-size:34px; line-height:1.05; font-weight:500; color:var(--deep-navy); margin:0; }
+
+  .news-feature-card { background:var(--cream); border-left:4px solid var(--gold); padding:30px 34px 32px; }
+  .news-feature-meta { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:14px; font-size:12px; color:var(--muted); }
+  .news-type { font-size:10px; letter-spacing:2px; text-transform:uppercase; font-weight:700; color:var(--gold); }
+  .news-feature-card h3 { font-family:'Cormorant Garamond',serif; font-size:clamp(27px,3vw,38px); line-height:1.12; font-weight:500; color:var(--deep-navy); max-width:980px; margin:0 0 12px; }
+  .news-deck { max-width:960px; font-size:15px; line-height:1.65; color:var(--charcoal); margin:0; }
+  .news-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+
+  .press-release { border-top:1px solid #ddd7cd; padding-top:46px; margin-top:8px; }
+  .press-release-header { max-width:980px; margin-bottom:34px; }
+  .press-release-label { font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:8px; }
+  .press-release-header time { display:block; font-size:13px; color:var(--muted); margin-bottom:14px; }
+  .press-release-header h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(34px,4.5vw,52px); line-height:1.08; font-weight:500; color:var(--deep-navy); margin:0 0 14px; }
+  .press-release-deck { font-size:17px; line-height:1.6; color:var(--charcoal); max-width:900px; }
+  .press-release-download { display:inline-block; margin-top:12px; font-size:13px; font-weight:700; color:var(--deep-navy); border-bottom:1px solid var(--gold); text-decoration:none; }
+
+  .press-release-body { max-width:860px; }
+  .press-release-body p { font-size:15px; line-height:1.78; color:var(--charcoal); margin:0 0 22px; }
+  .press-release-body blockquote { font-family:'Cormorant Garamond',serif; font-size:22px; line-height:1.5; color:var(--deep-navy); border-left:3px solid var(--gold); background:var(--cream); margin:28px 0; padding:22px 26px; }
+  .press-release-body h3 { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:500; color:var(--deep-navy); margin:36px 0 10px; }
+  .press-release-body a { color:var(--deep-navy); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:3px; }
+  .press-release-divider { color:var(--gold); letter-spacing:5px; text-align:center; margin:38px 0 30px; }
+  .news-resources { margin-top:58px; }
+
+  @media (max-width: 640px) {
+    .news-feature-card { padding:24px 22px 26px; }
+    .news-actions .button { width:100%; text-align:center; }
+    .press-release { padding-top:36px; }
+    .press-release-body blockquote { font-size:20px; padding:20px; }
+  }
+</style>
